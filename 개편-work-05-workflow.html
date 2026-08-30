@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Job Workflow · 채용 매칭 자동화</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="개편-kit.css">
+</head><body>
+
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="개편-index.html"><span>주원정</span><span class="en">Joo&nbsp;Wonjeong</span></a>
+    <nav class="site-nav" aria-label="주요 섹션">
+      <ul>
+        <li><a href="개편-index.html#cases">케이스</a></li>
+        <li><a href="개편-index.html#works">프로젝트</a></li>
+        <li><a href="개편-index.html#more">수상</a></li>
+        <li><a href="개편-index.html#about">소개</a></li>
+        <li><a href="개편-index.html#contact">연락처</a></li>
+      </ul>
+    </nav>
+  </div>
+  <nav class="chipbar chipbar--detail" aria-label="바로가기">
+    <ul>
+      <li><a href="개편-index.html#works">← 프로젝트 목록</a></li>
+      <li><a href="개편-index.html">홈</a></li>
+      <li><a href="개편-index.html#contact">연락처</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="detail-hero wrap">
+    <a class="back-link" href="개편-index.html#works"><span aria-hidden="true">←</span> 프로젝트 목록</a>
+    <h1>AI Job Workflow</h1>
+    <p class="subtitle">공고를 찾는 대신, 지원할 곳을 판단합니다.</p>
+    <div class="detail-meta"><span>채용 매칭 자동화</span><span>경험 DB 설계</span><span>기획·설계 단독</span></div>
+  </div>
+
+
+<section class="blk"><div class="wrap">
+  <div class="sec-mark reveal"><span class="no num">01</span><span class="ln"></span><span class="cat">Problem</span></div>
+  <h2 class="sec-title reveal">매번 <span class="hi">같은 일</span>을 반복하고 있었습니다.</h2>
+  <div class="chain reveal mt">
+    <span class="c">채용 사이트 방문</span><span class="ar">→</span>
+    <span class="c">공고 찾기</span><span class="ar">→</span>
+    <span class="c">JD 읽기</span><span class="ar">→</span>
+    <span class="c">내 경험과 비교</span><span class="ar">→</span>
+    <span class="c">지원 여부 판단</span>
+  </div>
+  <div class="flow reveal mt">
+    <div class="fnode"><div class="fk">Repeat</div><div class="fv">찾고 읽고 비교하는 과정은 매번 똑같이 반복됩니다.</div></div>
+    <div class="farrow"><span class="i18" data-ic="arrow"></span></div>
+    <div class="fnode last"><div class="fk">Decision</div><div class="fv">반복은 <strong>자동화</strong>하고, 판단에 시간을 쓰기로 했습니다.</div></div>
+  </div>
+</div></section>
+
+<section class="blk"><div class="wrap">
+  <div class="sec-mark reveal"><span class="no num">02</span><span class="ln"></span><span class="cat">Experience DB</span></div>
+  <h2 class="sec-title reveal">먼저, 저를 <span class="hi">데이터</span>로 만들었습니다.</h2>
+  <div class="steps reveal mt" style="--c:4">
+    <div class="scard"><div class="en num">01</div><h4>Experience</h4><p>어떤 경험을 했는지</p></div>
+    <div class="scard"><div class="en num">02</div><h4>Action</h4><p>직접 무엇을 했는지</p></div>
+    <div class="scard"><div class="en num">03</div><h4>Evidence</h4><p>어떤 결과를 만들었는지</p></div>
+    <div class="scard"><div class="en num">04</div><h4>Capability</h4><p>어떤 역량으로 연결되는지</p></div>
+  </div>
+  <div class="evidence reveal"><span class="ic" data-ic="bulb"></span><span>AI가 저를 추측하게 하지 않고, 실제 경험과 근거를 기준으로 비교하도록 만들었습니다.</span></div>
+</div></section>
+
+<section class="blk"><div class="wrap">
+  <div class="sec-mark reveal"><span class="no num">03</span><span class="ln"></span><span class="cat">Workflow</span></div>
+  <h2 class="sec-title reveal">찾고, 비교하고, 정리하는 과정을 <span class="hi">자동화</span>했습니다.</h2>
+  <div class="chain reveal mt">
+    <span class="c">Experience DB</span><span class="ar">→</span>
+    <span class="c">Job Collect</span><span class="ar">→</span>
+    <span class="c">JD Analysis</span><span class="ar">→</span>
+    <span class="c">AI Matching</span><span class="ar">→</span>
+    <span class="c">Priority</span><span class="ar">→</span>
+    <span class="c hot">Notion Tracker</span>
+  </div>
+  <div class="rows reveal mt">
+    <div class="row"><span class="rk">Job Collect</span><span class="rv">신규 채용공고 수집</span></div>
+    <div class="row"><span class="rk">JD Analysis</span><span class="rv">업무 · 요구 역량 분석</span></div>
+    <div class="row"><span class="rk">AI Matching</span><span class="rv">공고와 내 경험 DB 비교</span></div>
+    <div class="row judge"><span class="rk">Priority</span><span class="rv">최우선 · 추천 · 보류로 지원 우선순위 정리</span></div>
+    <div class="row"><span class="rk">Tracker</span><span class="rv">회사 · 공고 · 마감 · 지원 논리 · 적합도를 한곳에 기록</span></div>
+  </div>
+  <div class="evidence reveal"><span class="ic" data-ic="flag"></span><span>매주 월 · 목 자동으로 업데이트됩니다.</span></div>
+</div></section>
+
+<section class="blk"><div class="wrap">
+  <div class="sec-mark reveal"><span class="no num">04</span><span class="ln"></span><span class="cat">Result</span></div>
+  <h2 class="sec-title reveal">여러 사이트를 확인하는 대신, <span class="hi">한 화면</span>에서 판단합니다.</h2>
+  <p class="sec-sub reveal">회사 · 포지션 · 마감일 · 링크부터 지원 근거 · 적합도 · 지원 결과까지 한곳에서 관리합니다. — 화면을 누르면 크게 볼 수 있습니다.</p>
+  <div class="docviewer reveal" data-doc data-base="assets/workflow/tracker-" data-count="1" data-title="취업 지원 트래커 (회사·데이터는 비공개 처리)">
+    <div class="docgrid" style="grid-template-columns:1fr">
+      <figure data-doc-open data-page="1"><img src="assets/workflow/tracker-1.webp" width="1600" height="915" loading="lazy" alt="노션 취업 지원 트래커 화면. 마감일·상태·회사·공고명·메모·링크·적합도·결과 컬럼 구조가 보이고, 개별 회사 데이터는 비공개 처리되어 있다."><span class="pagetag">Notion · 취업 지원 트래커 · 회사·데이터 비공개</span></figure>
+    </div>
+  </div>
+</div></section>
+
+<section class="blk"><div class="wrap">
+  <div class="sec-mark reveal"><span class="no num">05</span><span class="ln"></span><span class="cat">Principle</span></div>
+  <h2 class="sec-title reveal">AI에게 <span class="hi">판단</span>을 맡기지는 않았습니다.</h2>
+  <div class="flow reveal mt">
+    <div class="fnode"><div class="fk">AI</div><div class="fv">찾기 · 읽기 · 정리 · 연결</div></div>
+    <div class="farrow"><span class="i18" data-ic="arrow"></span></div>
+    <div class="fnode last"><div class="fk">Me</div><div class="fv">커리어 방향 · 지원 여부 · <strong>최종 판단</strong></div></div>
+  </div>
+  <div class="insight reveal mt">
+    <div class="cat">Takeaway</div>
+    <h3>반복은 AI에게, <span class="hi">판단은 사람에게</span>.</h3>
+    <p>AI는 결정을 대신하는 도구보다, 더 좋은 결정에 시간을 쓰게 만드는 도구라고 생각합니다.</p>
+    <div class="chain"><span class="c">Collect</span><span class="ar">→</span><span class="c">Analyze</span><span class="ar">→</span><span class="c">Match</span><span class="ar">→</span><span class="c hot">Judge</span></div>
+    <p class="close"><b>ROLE</b> · 문제 정의 · 경험 DB 설계 · 워크플로우 구성 · 트래커 설계 — 전 과정 단독 진행</p>
+  </div>
+</div></section>
+
+<div class="wrap">
+<nav class="casenav casenav--end" aria-label="케이스 이동">
+          <a class="prev" href="개편-work-02-f1.html">
+            <span class="dir">← 이전</span>
+            <span class="t">Formula 1</span>
+          </a>
+          <!-- 프로젝트 마지막이라 홈의 다음 순서인 수상 섹션으로 이어 보낸다. -->
+          <a class="casenav-back" href="개편-index.html#more">← 홈으로 돌아가기</a>
+        </nav>
+</div>
+</main>
+<script src="개편-kit.js?v=2"></script>
+</body></html>
